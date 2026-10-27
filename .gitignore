@@ -1,0 +1,10 @@
+.data/
+backend/.venv/
+frontend/node_modules/
+__pycache__/
+.pytest_cache/
+lab/certs/out/
+_to_delete/
+android/build/
+android/lab-release.jks
+lab/bundle/

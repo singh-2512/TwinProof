@@ -97,5 +97,5 @@ deauthentication frames and stores only the protected SSID.
 
 ## Team
 
-- [Viren](https://github.com/Anonymous2512)
+- [Viren](https://github.com/singh-2512)
 - [Prabhav Varshney](https://github.com/prabhav001)
